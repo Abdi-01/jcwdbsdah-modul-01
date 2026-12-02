@@ -85,3 +85,4 @@ console.log(dateA.toLocaleString("id-ID"));
 // Set methodes: merubah informasi waktu
 dateA.setMonth(10);
 console.log(dateA.toLocaleString("id-ID"));
+console.log(dateA);
